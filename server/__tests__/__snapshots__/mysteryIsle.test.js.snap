@@ -1,0 +1,51 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`seeded island is fixed across releases (snapshot of known dates) 1`] = `
+[
+  {
+    "events": [
+      "storm",
+      "calm",
+      "calm",
+      "storm",
+      "rain",
+      "storm",
+      "calm",
+    ],
+    "mysteryId": "footprints",
+    "name": "Pelican Atoll",
+    "seed": "2026-12-01",
+    "weather": "Breezy",
+  },
+  {
+    "events": [
+      "heat",
+      "storm",
+      "heat",
+      "rain",
+      "rain",
+      "rain",
+      "rain",
+    ],
+    "mysteryId": "footprints",
+    "name": "Hidden Atoll",
+    "seed": "2027-01-15",
+    "weather": "Bright",
+  },
+  {
+    "events": [
+      "storm",
+      "calm",
+      "storm",
+      "calm",
+      "heat",
+      "calm",
+      "heat",
+    ],
+    "mysteryId": "lighthouse_light",
+    "name": "Driftwood Point",
+    "seed": "2030-06-30",
+    "weather": "Breezy",
+  },
+]
+`;
